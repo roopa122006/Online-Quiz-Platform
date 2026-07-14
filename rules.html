@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Online Quiz Platform</title>
+   <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <h1>🎓 Online Quiz Platform</h1>
+    </header>
+
+    <main class="container">
+
+        <div class="quiz-box">
+
+            <h2 id="welcome"></h2>
+
+            <p>
+                Test your knowledge on HTML, CSS and JavaScript.
+                Answer 10 multiple-choice questions and check your score at the end.
+            </p>
+
+            <div class="details">
+
+                <h3>Quiz Rules</h3>
+
+                <ul>
+                    <li>Total Questions : 10</li>
+                    <li>Each Question carries 1 Mark</li>
+                    <li>No Negative Marking</li>
+                    <li>Time Limit : 10 Minutes</li>
+                    <li>Click Start Quiz to Begin</li>
+
+                </ul>
+
+            </div>
+
+            <button id="start-btn">
+                Start Quiz
+            </button>
+
+        </div>
+
+    </main>
+
+    <footer>
+
+        <p>
+             Online Quiz Platform | Developed by Roopa
+        </p>
+
+    </footer>
+
+    <script>
+const username = localStorage.getItem("username");
+if (!username) {
+    window.location.href = "login.html";
+}
+document.getElementById("welcome").innerHTML =
+    "Welcome, " + username + " 👋";
+</script>
+<script src="app.js"></script>
+</body>
+</html>
